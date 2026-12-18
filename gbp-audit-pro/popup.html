@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GBP Audit Pro</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><img src="icons/icon48.png" alt=""><div><strong>GBP Audit Pro</strong><small>Local SEO toolkit</small></div></div>
+    <nav aria-label="Toolkit">
+      <button data-page="overview" class="active"><span class="navicon">◫</span> Overview</button>
+      <button data-page="audit"><span class="navicon">✓</span> Profile audit</button>
+      <button data-page="compare"><span class="navicon">▥</span> Competitors</button>
+      <button data-page="reviews"><span class="navicon">☆</span> Reviews</button>
+      <button data-page="seo"><span class="navicon">⌕</span> Website SEO</button>
+      <button data-page="rank"><span class="navicon">↗</span> Rank tracker</button>
+      <button data-page="tools"><span class="navicon">↗</span> Link tools</button>
+      <button data-page="reports"><span class="navicon">⇩</span> Reports</button>
+    </nav>
+    <div class="sidefoot"><span class="dot"></span> Local storage only<br><small>No API key required</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div id="crumb">WORKSPACE</div><button class="small ghost" id="help">Help &amp; privacy</button></header>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div id="content"></div>
+  </main>
+</div>
+<dialog id="helpDialog"><h2>How to use GBP Audit Pro</h2><p>Open a single business listing on Google Maps or Search, click the extension icon, and choose <b>Capture profile</b>. Verify extracted fields and save. If a field is blank, it was not detected; it may still exist.</p><p>For website SEO, open the business website in Chrome and invoke the extension from that tab. The audit checks the loaded page, not the whole site. Compare saved profiles, record manual position observations and analyse anonymised review samples.</p><p>Capture is user-initiated and reads the current page only. No background scanning, API calls, external analytics or account access. Data is stored in this Chrome profile; exports may contain your entered business information. Use only content you are authorised to inspect and retain, in accordance with applicable terms. Google may change its page layout.</p><form method="dialog"><button class="primary">Close</button></form></dialog>
+<script src="core.js"></script>
+<script src="capture.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
